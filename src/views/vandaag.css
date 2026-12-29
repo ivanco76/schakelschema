@@ -1,0 +1,97 @@
+.s-vandaag{--x:31px}
+.s-vandaag .kop{padding:calc(var(--sat) + 10px) 16px 14px;position:relative}
+.s-vandaag .kop p{margin:0}
+.s-vandaag .balk{display:flex;align-items:center;margin-right:-10px;min-height:48px;flex-wrap:wrap}.s-vandaag .balk h1{flex:1 0 auto;max-width:100%}
+.s-vandaag .rond.uit{opacity:.3}
+.s-vandaag .terug{display:inline-block;padding:10px 6px;margin:-10px 0 -10px 2px;font-weight:700;font-size:16px;text-underline-offset:3px}
+.s-vandaag .strook{display:grid;grid-template-columns:repeat(7,1fr);background:var(--vlak);color:var(--inkt);border-radius:12px;padding:4px;gap:2px}
+.s-vandaag .strook a{display:grid;justify-items:center;align-content:center;min-height:48px;border-radius:9px;text-decoration:none;font-size:13px;line-height:1.15;border:2.5px solid transparent}
+.s-vandaag .strook b{font:800 18px/1.1 Bricolage,sans-serif}
+.s-vandaag .strook .tr{background:var(--geel);color:#17201c}
+.s-vandaag .strook .nu b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:3px}
+.s-vandaag .strook [aria-current]{border-color:var(--inkt)}
+.s-vandaag .strook .tr[aria-current]{border-color:#17201c;box-shadow:0 0 0 2px var(--inkt)}
+.s-vandaag .wie{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding-top:12px;align-items:center}
+.s-vandaag .wie{flex-wrap:wrap}.s-vandaag .wie>div{flex:1 1 150px}
+.s-vandaag .kop .datum{font-size:17px;font-weight:600}
+.s-vandaag .contact{width:auto;min-width:132px;flex:none;text-align:center;font-size:14px;line-height:1.25}
+.s-vandaag .contact>div{position:relative;width:104px;height:104px;margin:0 auto 4px}
+.s-vandaag .contact svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.s-vandaag .contact circle{fill:none;stroke:#17201c33;stroke-width:8}
+.s-vandaag .contact .aan{stroke:#17201c}
+.s-vandaag .contact .net{animation:v-net .5s ease-out}
+@keyframes v-net{from{stroke:#fff;stroke-width:14}}
+.s-vandaag .contact .art{position:absolute;inset:10px;width:84px;height:84px;object-fit:contain}
+/* de schakelaar staat op de lijn: van hieruit loopt de stroomkring naar beneden */
+.s-vandaag .lijnkop{display:flex;align-items:center;gap:14px;margin-top:10px;position:relative}
+.s-vandaag .lijnkop::after{content:"";position:absolute;left:13px;width:4px;top:calc(50% + 23px);bottom:-60px;background:#17201c}
+.s-vandaag .lijnkop p{line-height:1.3}.s-vandaag .lijnkop b,.s-vandaag .lijnkop p span{display:block}
+.s-vandaag .lijnkop p span{font-size:15px}
+.s-vandaag .kop{overflow:clip}
+.s-vandaag .kaal{padding:16px 16px 12px;overflow:clip}.s-vandaag .kaal .lijnkop{margin:0}.s-vandaag .kaal .lijnkop::after{background:var(--inkt)}
+.s-vandaag .melding{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--v-blauw);text-decoration:none;font-size:15px;line-height:1.4}.s-vandaag .melding .i{width:20px}
+.s-vandaag .stekker{display:grid;gap:8px;justify-items:start;padding:18px 16px 20px;background:var(--v-groen)}
+/* stroomkring */
+.s-vandaag .kring{position:relative}
+.s-vandaag .mom{position:relative;display:grid;grid-template-columns:44px 1fr;gap:9px;padding:10px 16px 10px 9px}
+.s-vandaag .kring .mom::before{content:"";position:absolute;left:calc(var(--x) - 2px);top:0;bottom:0;width:4px;background:var(--inkt)}
+.s-vandaag .kring .mom:last-child::before{bottom:auto;height:32px}
+.s-vandaag .knoop{position:relative;width:44px;height:44px;display:grid;place-items:center;z-index:2;cursor:pointer}
+.s-vandaag span.knoop{cursor:default}
+.s-vandaag .knoop .vink{width:30px;height:30px}
+.s-vandaag .punt{width:24px;height:24px;border:3px solid var(--inkt);border-radius:50%;background:var(--vlak);display:grid;place-items:center}
+.s-vandaag .punt.tr{width:32px;height:32px;background:#17201c;color:var(--geel);border-color:light-dark(#17201c,#f3f4ec)}
+.s-vandaag .punt .i,.s-vandaag .knoop.tr .i{width:20px;height:20px}
+.s-vandaag .knoop.tr .i{position:absolute;pointer-events:none;color:var(--geel)}
+.s-vandaag .knoop.tr .vink:not(:checked){background:#17201c;border-color:light-dark(#17201c,#f3f4ec);width:34px;height:34px}
+.s-vandaag .knoop.tr .vink:checked+.i{display:none}
+.s-vandaag .in{padding-top:9px}
+.s-vandaag .tijd{font-size:15px;line-height:1.3;color:var(--zacht);font-weight:600}
+.s-vandaag .mom h2{font-size:22px}
+.s-vandaag .sub{font-size:15px;color:var(--zacht);margin-top:3px}
+.s-vandaag .mom.dicht,.s-vandaag .mom.taak{padding-block:2px}
+.s-vandaag .mom.dicht .in,.s-vandaag .mom.taak .in{padding-top:0}
+.s-vandaag .regel{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:0;border:0;background:none;text-align:start;text-decoration:none;line-height:1.3}
+.s-vandaag .dicht .regel>span{flex:none;color:var(--zacht);font-size:15px;min-width:62px}
+.s-vandaag .regel b{font-weight:700}.s-vandaag .regel .i{width:20px;margin-left:auto;color:var(--zacht);transition:transform .15s}
+.s-vandaag .regel[aria-expanded=true] .i{transform:rotate(90deg)}
+.s-vandaag .dicht.klaar .regel b{font-weight:500;color:var(--zacht)}
+.s-vandaag .regel small{display:block;font-size:14px;color:var(--zacht)}
+/* drie draden: takken af van de lijn en lopen in het bord */
+.s-vandaag .bord{position:relative;margin-top:8px;display:grid;align-items:center}
+.s-vandaag .bord ul{grid-area:1/1;display:grid;gap:4px}
+.s-vandaag .bord li{position:relative;padding:4px 118px 9px 0;line-height:1.15;font-size:15px}
+.s-vandaag .bord li b{font:800 21px/1.1 Bricolage,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.s-vandaag .bord li::after{content:"";position:absolute;left:-31px;right:50px;bottom:0;height:6px;background:var(--bruin)}
+.s-vandaag .bord .d-ei::after{background:var(--blauw)}
+.s-vandaag .bord .d-gr::after{background:repeating-linear-gradient(90deg,#217a3c 0 12px,var(--draadgeel) 12px 22px)}
+.s-vandaag .bord .art{grid-area:1/1;justify-self:end;position:relative;z-index:1;width:112px;height:112px;object-fit:contain;align-self:end;margin-bottom:-14px}
+.s-vandaag .bord .art.laag{width:128px;margin-bottom:-6px}.s-vandaag .beurt .bord .art.laag{margin-bottom:-14px}
+.s-vandaag .bord:not(:has(.art)) li{padding-right:0}.s-vandaag .bord:not(:has(.art)) li::after{right:0}
+.s-vandaag .art.leeg{border-radius:50%;background:var(--vlak);border:3px solid var(--kast)}
+.s-vandaag .extra{display:grid;gap:8px;margin-top:20px;font-size:15px}
+.s-vandaag .link{display:inline-flex;align-items:center;gap:4px;justify-self:start;min-height:44px;padding:0;border:0;background:none;font-size:16px;font-weight:700;text-align:start;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}.s-vandaag .link .i{width:18px;height:18px}
+.s-vandaag .keuze{background:var(--v-geel)}.s-vandaag .beurt .keuze{background:var(--vlak)}.s-vandaag .keuze button{font-size:15px;padding:4px 6px}
+/* nu aan de beurt */
+.s-vandaag .beurt{background:var(--v-geel);padding-block:14px 18px;margin-block:6px}
+.s-vandaag .beurt.taak{padding-block:8px;margin:0}.s-vandaag .kop+.kring .taak:not(.wegen){padding-block:6px}.s-vandaag .kop+.kring{padding-top:6px}.s-vandaag .kop+.kring::before{content:"";position:absolute;left:calc(var(--x) - 2px);top:0;height:6px;width:4px;background:var(--inkt)}
+.s-vandaag .kring .beurt::before{top:-6px;bottom:-6px}.s-vandaag .kring .beurt:last-child::before{height:44px;bottom:auto}
+.s-vandaag .tag{display:inline-flex;gap:8px;align-items:baseline;border:2.5px solid #17201c;border-radius:7px;background:var(--geel);color:#17201c;font-weight:800;line-height:1.2;padding:3px 9px;margin:0 0 8px}.s-vandaag .tag span{font-weight:600}
+.s-vandaag .beurt h2{font-size:30px}.s-vandaag .beurt.taak .regel b{font:800 22px/1.1 Bricolage,sans-serif}
+.s-vandaag .beurt .bord li{padding-block:7px 11px;padding-right:130px}.s-vandaag .beurt .bord li b{font-size:29px}
+.s-vandaag .beurt .bord .art,.s-vandaag .beurt .bord .art.laag{width:148px;height:148px}
+.s-vandaag .bord li:nth-last-child(n+4){padding-right:0}.s-vandaag .bord li:nth-last-child(n+4)::after{right:0}
+.s-vandaag .beurt .knop{margin-top:14px}
+/* wegen */
+.s-vandaag .weeg{display:flex;align-items:center;justify-content:space-between;gap:10px}.s-vandaag .weeg label{font-weight:700;line-height:1.3}
+.s-vandaag .weeg .veld{width:112px;flex:none}.s-vandaag .weeg input{min-height:44px;padding:7px 0;text-align:end}
+.s-vandaag .fout{color:var(--rood);font-size:14px;font-weight:600}
+.s-vandaag .mom.wegen{padding-top:8px}.s-vandaag .wegen .link{font-size:15px}
+.s-vandaag .ook{background:var(--v-groen);padding:18px 0 14px;margin-top:20px}.s-vandaag .ook h2{padding:0 16px 6px}
+.s-vandaag .voorbeeld{background:var(--v-geel);margin-top:20px;padding:20px 16px 18px}.s-vandaag .voorbeeld .strook{margin-top:12px}
+.s-vandaag .tips{background:var(--geel);color:#17201c;padding:8px 16px;margin-top:20px}.s-vandaag .ook+.tips{margin-top:0}
+.s-vandaag .tips summary{min-height:48px;list-style:none;justify-content:space-between}.s-vandaag .tips summary::-webkit-details-marker{display:none}.s-vandaag .tips .i{width:20px;transition:transform .15s}.s-vandaag .tips [open] .i{transform:rotate(90deg)}.s-vandaag .tips p{padding-bottom:12px}.s-vandaag .tips details+details{border-top:1px solid #17201c55}
+.s-vandaag .tips :focus-visible,.s-vandaag .kop :focus-visible{outline-color:#17201c}
+@media(max-width:374px){.s-vandaag .contact{min-width:126px;font-size:13px}.s-vandaag .bord li{padding-right:104px}.s-vandaag .bord .art{width:100px;height:100px}.s-vandaag .bord .art.laag{width:112px}.s-vandaag .beurt .bord li{padding-right:116px}.s-vandaag .beurt .bord li b{font-size:26px}.s-vandaag .beurt .bord .art,.s-vandaag .beurt .bord .art.laag{width:122px;height:122px}.s-vandaag .weeg .veld{width:100px}.s-vandaag .keuze button{font-size:14px}}
+.s-vandaag .bord li:nth-last-child(n+4).d-ei{padding-right:0}
+@media(max-width:340px){.s-vandaag .balk h1{font-size:30px}}

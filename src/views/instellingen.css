@@ -1,0 +1,15 @@
+.s-instellingen .kop{padding-top:calc(var(--sat) + 4px)}
+.s-instellingen .deel{padding:24px 16px;display:grid;gap:14px}
+.s-instellingen .draai{width:92px;height:92px;flex:none}.s-instellingen .wijzer{transform-origin:60px 64px;transition:transform .25s}
+.s-instellingen [data-stand="-1"] .wijzer{transform:rotate(-45deg)}.s-instellingen [data-stand="1"] .wijzer{transform:rotate(45deg)}
+.s-instellingen .standen{margin:0 -16px}.s-instellingen .standen label{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:14px 16px;cursor:pointer;border-top:1px solid var(--lijn);font-size:15px}.s-instellingen .standen label:has(:checked){background:var(--v-geel)}
+.s-instellingen .naam{display:block;font:800 18px/1.3 Bricolage,sans-serif;margin-bottom:3px}
+.s-instellingen .tabel{font-size:15px}.s-instellingen .tabel :is(th,td)+:is(th,td){white-space:nowrap}.s-instellingen .tabel small{display:block;font-size:13px;color:var(--zacht)}.s-instellingen .anders{background:var(--geel);color:#17201c;padding:1px 6px;border-radius:5px;margin-right:-6px}.s-instellingen .tabel small{white-space:nowrap}
+.s-instellingen .noot:empty{display:none}
+.s-instellingen .vlak-roze .keuze{background:var(--vlak)}
+.s-instellingen .toestel{display:grid;gap:22px}.s-instellingen .toestel h3{margin-bottom:12px}.s-instellingen .stappen{gap:10px}
+@media(min-width:600px){.s-instellingen .toestel{grid-template-columns:1fr 1fr}}
+.s-instellingen .status{display:flex;gap:10px}.s-instellingen .status.goed .i{color:var(--groen)}.s-instellingen .status.slecht{color:var(--rood)}
+.s-instellingen .knoppen{display:grid;gap:10px}
+.s-instellingen .wis{display:inline-flex;align-items:center;gap:8px;min-height:48px;border:0;background:none;padding:0;color:var(--rood);font-weight:700;justify-self:start}
+.b-instellingen .fout{color:var(--rood);font-weight:600}.b-instellingen .rood{background:#b3261e;color:#fff;border-color:#b3261e}.b-instellingen label.knop:focus-within{outline:3px solid var(--blauw);outline-offset:2px}

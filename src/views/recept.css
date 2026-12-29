@@ -1,0 +1,35 @@
+.s-recept .top{padding-top:var(--sat)}
+.s-recept .balk{display:flex;justify-content:space-between;align-items:center;padding:4px 16px 0;gap:8px}
+.s-recept .aan{display:flex;align-items:center;gap:8px;min-height:48px;padding:0;border:0;background:none;font-size:15px;font-weight:600}
+.s-recept .aan .schakelaar{zoom:.75}
+.s-recept .hoofd{display:grid;gap:16px}
+.s-recept .titel{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}.s-recept .kcal b{font-size:18px}
+.s-recept .porties{display:flex;align-items:center;justify-content:space-between;border:2px solid var(--inkt);border-radius:99px;padding:2px}
+.s-recept .porties output{font:800 22px/1 Bricolage,sans-serif;font-variant-numeric:tabular-nums}
+.s-recept .porties .rond{width:48px;height:48px;background:var(--geel);color:#17201c}.s-recept .porties .rond:disabled{background:none;color:var(--zacht);opacity:.5}
+.s-recept [data-tabel]{overflow-x:auto;margin-inline:-16px;padding-inline:16px}.s-recept .tabel td{padding:0;height:52px;vertical-align:middle;font-size:17px}.s-recept .tabel :is(th,td)+:is(th,td){white-space:nowrap}.s-recept .tabel th{vertical-align:bottom;font-size:15px}
+.s-recept .tabel.drie th:last-child{white-space:normal;width:78px;line-height:1.2}.s-recept .tabel.drie td:last-child{color:var(--zacht);white-space:normal;width:78px;line-height:1.2}
+.s-recept .ing{cursor:pointer}.s-recept .ing label{display:flex;align-items:center;gap:12px;min-height:51px;line-height:1.25;cursor:pointer}
+.s-recept .ing small{display:block;font-size:13px;font-weight:500;color:var(--zacht)}
+.s-recept .ing.af td{color:var(--zacht)}.s-recept .ing.af label>span{text-decoration:line-through;text-decoration-thickness:1px}
+.s-recept .tabel tbody .som td,.s-recept .tabel.drie .som td:last-child{font-weight:800;color:var(--inkt);border-bottom:2px solid var(--inkt)}
+.s-recept .kookstappen{display:grid;gap:8px;margin:12px 0 0}
+.s-recept .stap{padding:8px 0 12px}.s-recept .stap label{display:grid;grid-template-columns:36px 1fr;gap:12px;min-height:44px;cursor:pointer}
+.s-recept .stap .num{width:36px;height:36px;font-size:17px}.s-recept .stap .num .i{display:none;width:22px;stroke-width:3}.s-recept .tekst{font-size:20px;line-height:1.45;padding-top:3px}
+.s-recept .stap.af .num>span{display:none}.s-recept .stap.af .num .i{display:block}.s-recept .stap.af .num{background:none;color:var(--inkt);border-color:var(--inkt)}.s-recept .stap.af .tekst{color:var(--zacht)}
+.s-recept .stap label:focus-within .num{outline:3px solid var(--blauw);outline-offset:2px}
+.s-recept .timers,.s-recept .smaak,.s-recept .extra{margin:10px 0 0 48px}.s-recept .timers{display:flex;flex-wrap:wrap;gap:8px}.s-recept .timerknop{min-height:48px;text-align:start;line-height:1.2}
+.s-recept .smaak{display:flex;align-items:center;gap:12px;font-size:16px}.s-recept .smaak .art{width:80px;flex:none}.s-recept .smaak a{font:800 20px Bricolage,sans-serif}.s-recept .smaak a,.s-recept .extra a{display:inline-flex;align-items:center;min-height:44px}
+.s-recept [data-noot]:not(:empty){margin-top:16px}
+.s-recept .oven>p{margin-top:6px}
+.s-recept .tijdlijn{--u:7px;position:relative;height:calc(40*var(--u) + 32px);margin:16px 0}
+.s-recept .tijdlijn::before,.s-recept .vul{content:"";position:absolute;left:11px;top:16px;width:8px;height:calc(40*var(--u));background:var(--geel)}.s-recept .tijdlijn .vul{height:calc(var(--m)*var(--u));background:var(--inkt)}
+.s-recept .tijdlijn li{position:absolute;left:0;right:0;top:calc(var(--m)*var(--u));height:32px;display:grid;grid-template-columns:30px 66px 1fr auto;gap:10px;align-items:center}
+.s-recept .tijdlijn li::before{content:"";width:22px;height:22px;margin-left:4px;border:4px solid var(--inkt);border-radius:50%;background:var(--grond)}.s-recept .tijdlijn .eind::before,.s-recept .tijdlijn .voorbij::before{background:var(--inkt)}
+
+.s-recept .loopt .eind:not(.voorbij)::before{background:var(--grond)}
+.s-recept .tijdlijn b{font:800 18px Bricolage,sans-serif;white-space:nowrap}.s-recept .tijdlijn time{font-weight:700;font-variant-numeric:tabular-nums}
+.s-recept .buren{display:grid;grid-template-columns:1fr 1fr}.s-recept .buren a{display:grid;align-content:start;padding:16px;text-decoration:none;font-size:15px}.s-recept .buren b{font:800 20px/1.1 Bricolage,sans-serif}.s-recept .buren .art{height:88px;width:100%;object-fit:contain;object-position:left;margin-bottom:8px}.s-recept .buren .volgend{text-align:end}.s-recept .buren .volgend .art{object-position:right}
+.s-recept .buren a:only-child{grid-column:1/-1}
+.s-recept .lijst a{display:flex;justify-content:space-between;align-items:center;min-height:56px;border-bottom:1px solid var(--lijn);font-size:18px;font-weight:700;text-decoration:none}
+.s-recept .dim{margin-top:14px}.s-recept .dim a{display:inline-block;padding:10px 0;margin:-10px 0}
